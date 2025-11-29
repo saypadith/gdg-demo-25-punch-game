@@ -52,8 +52,6 @@ mp_hands = mp.solutions.hands # Keep for drawing styles if needed
 def landmark_to_np(landmark, w, h):
     return np.array([landmark.x * w, landmark.y * h], dtype=np.float32)
 
-
-
 # compute_hand_openness removed as we use Gesture Recognizer now
 
 def fist_bbox(hand_landmarks, w, h):
